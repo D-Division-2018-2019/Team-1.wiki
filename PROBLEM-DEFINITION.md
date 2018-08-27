@@ -49,7 +49,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
 
-# Problem Definition version
+# Problem Definition version1.1
 Design a wireless robot that LOOK like a BUG. It must be portable and last for a long time.
 
 # 1.3 Identify constraints
