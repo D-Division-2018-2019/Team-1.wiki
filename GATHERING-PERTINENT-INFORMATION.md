@@ -7,7 +7,32 @@ Not only BUG BOT that swim in water, in fact we can create such BUG BOTS that ca
 Inspired by examples like this, engineers are producing ensembles of small, insect-like robots that cooperatively perform jobs that might be difficult, dangerous or tedious for humans to carry out. As in nature, these robotic system tend to be decentralized, composed of agents doing simple things that add up to communal achievements. although the current price tags per unit are generally in the triple digits, developers hope one day to make the devices so expensive that some robots could be lost or damaged without jeopardizing the entire machine.<br>
 
 
- ![this is how BUG  looks like](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Zuiw-DpY-MXh6DmZaNE6JAdf0Pp5v5uPw3xKGwlYgsdDVrHa6g)
+ ![this is how BUG  looks like](https://upload.wikimedia.org/wikipedia/commons/b/b8/CSIRO_ScienceImage_10809_Dung_beetle_Onthophagus_nigriventris.jpg)
+
+
+
+# EXISTING SOLUTIONS
+* Showing 3D videos in order to know about that.It feels like the real bug so that we can easily understand.
+* Videos and photos to understand the parts
+* engineers are already made some such robots ,we can study them.Any how those robots are costly to common peaple to use and study
+
+
+# Some of WEBSITES related to our project
+
+* https://www.livescience.com/51728-insect-inspired-robot-jumps-on-water.html
+* http://discovermagazine.com/2013/may/14-bug-inspired-robots-designed-to-do-our-dirty-work
+* https://www.technologyreview.com/s/408265/robotic-insect-takes-off/
+* https://www.asme.org/engineering-topics/articles/robotics/bots-and-bugs-in-harmony
+* https://www.learnaboutrobots.com/bugs.htm
+* https://www.astrobio.net/robotics-a-i/bug-bots/
+* https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
+* http://crosstalk.cell.com/blog/robot-bugs-the-only-acceptable-kind-of-insect
+* https://www.roboticstomorrow.com/article/2017/12/is-that-a-bug-or-a-robotic-spy/11089/
+
+
+![BUG BOT](http://crosstalk.cell.com/hs-fs/hubfs/Images/Pop_Sci/Robot_bugs_The_only_acceptable_kind_of_insect/bugs-featured1.jpg?t=1535134711360&width=769&name=bugs-featured1.jpg)
+
+# Components and sub-components recquired for our project:
 
 
 
