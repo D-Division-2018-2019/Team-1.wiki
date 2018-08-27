@@ -46,4 +46,13 @@ Inspired by examples like this, engineers are producing ensembles of small, inse
 |7	|Plastics for outer body|-	|-      |
 
 
+# Estimated Cost
+|S.No.	|COMPONENT	|COST(Rs)
+|-------|---------------|--------
+|1	|Bluetooth Module|	700
+|2      | Arduno UNO      |600 
+|3      |DC Motors      |500
+|4      |Outer body and Misclleaneous|1900
+Total	3700/-
+
 
