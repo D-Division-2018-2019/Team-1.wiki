@@ -13,7 +13,7 @@
 |02    |What should be the weight of ROBOT|Identify constraint
 |03    |What should be the cost of ROBOT|Identify constraint
 |04    |How should be control ROBOT |Establish objective
-|05    |It should be stable pr movable|Estalish objective
+|05    |It should be stable or movable|Estalish objective
 |06    |How should the robot look like	|Establish objective
 |07	|How long should it work	|Establish objective
 |08    |Which material would you like to use|Establish objective
@@ -46,5 +46,32 @@ Rank the objectives in order of decreasing value of importance and the list is
 2. Look
 3. Portable
 4. Last for a long time
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
+
+# Problem Definition version
+Design a wireless robot that LOOK like a BUG. It must be portable and last for a long time.
+
+# 1.3 Identify constraints
+* ROBOT making cost should be less than 4,000/-.
+* it should be small in size.
+* Its weight must be under 1kg.
+
+# Problem Definition version 1.2
+Design a wireless robot that look like a bug.It must be portable and last for a lng time.
+Also the making of the robot should not cost more than Rs. 4,000/-.It should be small in size and weight of less than 1kg.
+
+# 1.4 Establish functions
+* it moves Forward and Backward.
+* it is made up fiber material.
+* it has LED lights.
+* It can rotate.
+
+# Problem Definition version 1.3
+Design a wireless robot that look like a bug.it must be portable and last for long time.
+also the making of the robot should not cost more than Rs.4,000/-.It should be small in size and weight of less than 1kg.
+The robot shuld move forward as well as backward.The body of the robot is made up of fiber material.
+Eyes have the LED lights and also it is rotatable.
+
 
 
