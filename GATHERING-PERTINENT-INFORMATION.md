@@ -34,5 +34,16 @@ Inspired by examples like this, engineers are producing ensembles of small, inse
 
 # Components and sub-components recquired for our project:
 
+|S.NO	|COMPONENTS	|WORKING PRINCIPLE	|LINKS
+|-------|---------------|-----------------------|-----
+|  1	|ARDUINO UNO	|Microcontroller based  |
+|       |               |       on Tmega328	|
+|2	|Bluetooth Module|sending & receiving data in the form of RADIOWAVES	
+|3	|DC Motors	Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force	-
+|4	|Rechargable Batteries|	Redox Reactions|	
+|5	|Metal/Plastic Base   |	-	|-      |
+|6	|Insulated Wires      |	-	|-      |
+|7	|Plastics for outer body|-	|-      |
+
 
 
