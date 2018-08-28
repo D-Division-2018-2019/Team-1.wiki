@@ -1,13 +1,12 @@
 # INTRODUCTION
-What is the meaning of BUG BOT? Where all we use it?<br>
-We discussed many things in our team to know about what actually the BUG BOT means.and we arrive many things but still we wanted to know more about this so, we visited many websites and arrive at such instructing stuffs.<br>
-These BUG BOT comes under SWARMS OF ROBOTICS. BUG BOT is actually a robot which can do some work that we need and produce some kind of sound and more.<br> 
-Swarms of robots inspired by water-hopping insects could one day be used for surveillance, search-and-rescue missions and environmental monitoring, researches say.<br>
-Not only BUG BOT that swim in water, in fact we can create such BUG BOTS that can survive any where in order to help the people.<br>
-Inspired by examples like this, engineers are producing ensembles of small, insect-like robots that cooperatively perform jobs that might be difficult, dangerous or tedious for humans to carry out. As in nature, these robotic system tend to be decentralized, composed of agents doing simple things that add up to communal achievements. although the current price tags per unit are generally in the triple digits, developers hope one day to make the devices so expensive that some robots could be lost or damaged without jeopardizing the entire machine.<br>
+In this world we can see many types of animals, insects and ect.<br>
+
+More then 1,200 species of animals have evolve the ability to walk on water. These include tiny creatures such as insects and spiders and larger beasts such as reptiles, birds and even mammals.<br>
+
+By observing how insects behave, work and all that, engineers made some innovations to create artificial insect robot. And these robots are used in various applications in our day to day life. these artificial BUG BOTS are normally used in national parks to study the life style of various animals and birds. Nowadays these artificial bug bots are used by scientists to send them to the other planet and to study conditions present over there. Where the human beings are not able to go, there we can send these artificial robot to study the condition over there. 
 
 
- ![this is how BUG  looks like](https://upload.wikimedia.org/wikipedia/commons/b/b8/CSIRO_ScienceImage_10809_Dung_beetle_Onthophagus_nigriventris.jpg)
+ 
 
 
 
