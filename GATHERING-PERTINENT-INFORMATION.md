@@ -117,6 +117,16 @@ Fig.6[6]
 !(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE)
 Fig.7[7]
 
+# Relevant ideas about market products
+
+**Robotic ant available in online market**
+* https://images-na.ssl-images-amazon.com/images/I/41AtdlykuQL._AC_US218_.jpg
+**Ant that is of electric available in market** 
+ * https://images-na.ssl-images-amazon.com/images/I/41R56GYT0uL._AC_US218_.jpg
+**Robotic ant toys for kids used for entertainment purpose**
+* https://rukminim1.flixcart.com/image/612/612/jlcmavk0/action-figure/z/f/d/ant-hex-bug-original-imaf8g4qzkzrt6qv.jpeg?q=70
+* https://rukminim1.flixcart.com/image/612/612/jf1fafk0/learning-toy/h/j/f/wenasi-1-pc-educational-solar-powered-ant-robot-toy-gadget-gift-original-imaf3hayetynsp3a.jpeg?q=70
+* https://images-na.ssl-images-amazon.com/images/I/411muIuwV4L._AC_US218_.jpg
 
                                                
                          	      
@@ -125,10 +135,15 @@ Fig.7[7]
 # Estimated Cost
 |S.No.	|COMPONENT	|COST(Rs)
 |-------|---------------|--------
-|1	|Bluetooth Module|	700
-|2      | Arduno UNO      |600 
-|3      |DC Motors      |500
-|4      |Outer body and Misclleaneous|1900
-Total	3700/-
+|1	|DC motors      | 600
+|2      |Micro-controller|400 
+|3      |Heat shrinker  |1200
+|4      |Wire           |100
+|5      |Plastic base   |500
+|6      |Wooden pad     |150
+|7      |LED bulbs      |300
+|8      |Battery        |200
+
+Total	3450/-
 
 
