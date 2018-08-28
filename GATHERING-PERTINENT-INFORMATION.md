@@ -120,13 +120,13 @@ Fig.7[7]
 # Relevant ideas about market products
 
 **Robotic ant available in online market**
-* https://images-na.ssl-images-amazon.com/images/I/41AtdlykuQL._AC_US218_.jpg
+* !(https://images-na.ssl-images-amazon.com/images/I/41AtdlykuQL._AC_US218_.jpg)
 **Ant that is of electric available in market** 
- * https://images-na.ssl-images-amazon.com/images/I/41R56GYT0uL._AC_US218_.jpg
+* 1R56!(https://images-na.ssl-images-amazon.com/images/I/4GYT0uL._AC_US218_.jpg)
 **Robotic ant toys for kids used for entertainment purpose**
-* https://rukminim1.flixcart.com/image/612/612/jlcmavk0/action-figure/z/f/d/ant-hex-bug-original-imaf8g4qzkzrt6qv.jpeg?q=70
-* https://rukminim1.flixcart.com/image/612/612/jf1fafk0/learning-toy/h/j/f/wenasi-1-pc-educational-solar-powered-ant-robot-toy-gadget-gift-original-imaf3hayetynsp3a.jpeg?q=70
-* https://images-na.ssl-images-amazon.com/images/I/411muIuwV4L._AC_US218_.jpg
+* !(https://rukminim1.flixcart.com/image/612/612/jlcmavk0/action-figure/z/f/d/ant-hex-bug-original-imaf8g4qzkzrt6qv.jpeg?q=70)
+* !( https://rukminim1.flixcart.com/image/612/612/jf1fafk0/learning-toy/h/j/f/wenasi-1-pc-educational-solar-powered-ant-robot-toy-gadget-gift-original-imaf3hayetynsp3a.jpeg?q=70)
+* !(https://images-na.ssl-images-amazon.com/images/I/411muIuwV4L._AC_US218_.jpg)
 
                                                
                          	      
