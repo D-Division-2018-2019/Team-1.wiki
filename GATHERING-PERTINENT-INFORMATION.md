@@ -26,6 +26,29 @@ This is how the robotic ant look like,
 Fig.02[2] 
 
 
+# DIY PROJECTS
+1.**Robotic ant**
+Fun arduino project arduino mega and seromoters, imitating motion of ants.
+https://www.hackster.io/jayesh_nawani/robotic-ant-1a74e5
+
+2.**Make a robot ant**
+While this is a fairly intricate robot, some of the motor techniques and circuits can be used for other simper robots.
+https://www.instructables.com › technology › robots 
+ 
+3.**Ant project**
+The project deals with making a cool and easy project on robotic by using arduino mega and servo motors, along with scarp metal that we found at home.
+https://create.arduino.cc/projecthub/jayesh_nawani/robotic-ant-1a74e5
+
+4.**The ants: A community of micro robotes**
+The ants are a community of cubic-inch micro robots at the MIT Artificial Intelligence Lab [3].There are two main goals for this project.
+idm-lab.org/project-b.html
+
+5.**Tutorials on ant robotics**
+Ants are fascinating social insects. they are oniy capable of short rang interaction, yet communities of ants are able to solve some complex problems efficiently and reliably.
+idm-lab.org/antrobotics-tutorial.htm
+
+**DIY project related video**
+http://io.workspace.howest.be/TIII/?p...    
 
 # Some of WEBSITES related to our project
 
@@ -40,7 +63,7 @@ Fig.02[2]
 * https://www.roboticstomorrow.com/article/2017/12/is-that-a-bug-or-a-robotic-spy/11089/
 
 
-![BUG BOT](http://crosstalk.cell.com/hs-fs/hubfs/Images/Pop_Sci/Robot_bugs_The_only_acceptable_kind_of_insect/bugs-featured1.jpg?t=1535134711360&width=769&name=bugs-featured1.jpg)
+![BUG BOT]()
 
 # Components and sub-components recquired for our project:
 
