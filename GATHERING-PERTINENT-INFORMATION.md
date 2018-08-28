@@ -63,17 +63,18 @@ http://io.workspace.howest.be/TIII/?p...
 * https://www.roboticstomorrow.com/article/2017/12/is-that-a-bug-or-a-robotic-spy/11089/
 
 
-![BUG BOT]()
+![BUG BOT](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmPxPCWBIuG7oCMjD8ISRpUBU8p2agcM8GZKLYZY3LloNeGnUMQ)
+Fig.3[3]
 
 # Components and sub-components required for our project
-1.DC motor
-2.Micro-controller
-3.Heat shrinker
-4.Battery
-5.Wire
-6.plastic base
-7.Wooden pad
-8.LED bulbs
+* DC motor
+* Micro-controller
+* Heat shrinker
+* Battery
+* Wire
+* plastic base
+* Wooden pad
+* LED bulbs
 
 # Components and Working principles 
 
@@ -93,6 +94,28 @@ http://io.workspace.howest.be/TIII/?p...
 |7      |Wooden pad     |-                             |-
 |8      |LED bulbs      |It is p-n junction diode that emits light when it is activated|https://www.toppr.com 
 
+# Direct solutions available for project
+
+1.For the BionicANTs, Festo has not only taken the delicate anatomy of the natural ant as a role model. For the first time, the cooperative behaviour of the creatures is also transferred to the world of technology using complex control algorithms.
+[4]
+
+!(https://www.festo.com/group/en/repo/assets/00257-bionicants-1532x900px.jpg)
+Fig.4[4]
+
+2.Ant robotics is a special case of swarm robotics. Swarm robots are simple robots with limited sensing and computational capabilities. This makes it feasible to deploy teams of swarm robots and take advantage of the resulting fault tolerance and parallelism. Swarm robots cannot use conventional planning methods due to their limited sensing and computational capabilities. Thus, their behavior is often driven by local interactions. 
+
+!(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc)
+Fig.5[5]
+
+
+3.One day these artificial robotic ants will replace all the workers in factury.Such robots are available presently in society.It is helping in a very large scale to human being.
+
+!(https://assets.entrepreneur.com/article/1428089124_ants.gif)
+Fig.6[6]
+
+4.Robotic ants are also available for the entertainment purpose and as toys for kids.
+!(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE)
+Fig.7[7]
 
 
                                                
