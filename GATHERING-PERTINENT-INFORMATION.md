@@ -65,18 +65,38 @@ http://io.workspace.howest.be/TIII/?p...
 
 ![BUG BOT]()
 
-# Components and sub-components recquired for our project:
+# Components and sub-components required for our project
+1.DC motor
+2.Micro-controller
+3.Heat shrinker
+4.Battery
+5.Wire
+6.plastic base
+7.Wooden pad
+8.LED bulbs
+
+# Components and Working principles 
+
 
 |S.NO	|COMPONENTS	|WORKING PRINCIPLE	|LINKS
 |-------|---------------|-----------------------|-----
-|  1	|ARDUINO UNO	|Microcontroller based  |
-|       |               |       on Tmega328	|
-|2	|Bluetooth Module|sending & receiving data in the form of RADIOWAVES	
-|3	|DC Motors	Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force	-
-|4	|Rechargable Batteries|	Redox Reactions|	
-|5	|Metal/Plastic Base   |	-	|-      |
-|6	|Insulated Wires      |	-	|-      |
-|7	|Plastics for outer body|-	|-      |
+|1	|DC motors      |When a current-carrying conductor is placed in a magnetic field,|
+|       |               |it experiences mechanical force| www.studyelectrical.com
+|2      |Microcontroller|The micro-controller contains one or more CPU's along with the memory and programable input or 
+|       |               |output peripherals|https://en.m.wekipedia.org
+|3      |Heat shrinker  |The strength depends upon the distance between the molecules and the crystalline nature of the 
+|       |               |molecular structure|http://berrycpg.com
+|4      |Battery        |When two dissimilar metalic compounds are immersed in an electrolite.there will be potential 
+|       |               |difference produced between these metalic compounds|https://www.electrical4you.com
+|5      |Wire           |Passes the current            |-
+|6      |Plastic base   |-                             |-
+|7      |Wooden pad     |-                             |-
+|8      |LED bulbs      |It is p-n junction diode that emits light when it is activated|https://www.toppr.com 
+
+
+
+                                               
+                         	      
 
 
 # Estimated Cost
