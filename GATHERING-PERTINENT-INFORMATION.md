@@ -16,9 +16,15 @@ This is how the robotic ant look like,
 
 
 # EXISTING SOLUTIONS
-* Showing 3D videos in order to know about that.It feels like the real bug so that we can easily understand.
-* Videos and photos to understand the parts
-* engineers are already made some such robots ,we can study them.Any how those robots are costly to common peaple to use and study
+* 3-D design can be shown.
+* Engineers are designed many types of artificial ants, We can understand by those models.
+* In market such kind of toys or models are available by which we can study about ant robots.
+* We can show some videos and photos in order to identify different parts of robotic ant.
+
+
+![Ants that are available in markets](http://www.supermommy.com.sg/wp-content/uploads/2014/06/3.jpg)
+Fig.02[2] 
+
 
 
 # Some of WEBSITES related to our project
