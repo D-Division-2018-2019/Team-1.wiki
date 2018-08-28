@@ -3,10 +3,15 @@ In this world we can see many types of animals, insects and ect.<br>
 
 More then 1,200 species of animals have evolve the ability to walk on water. These include tiny creatures such as insects and spiders and larger beasts such as reptiles, birds and even mammals.<br>
 
-By observing how insects behave, work and all that, engineers made some innovations to create artificial insect robot. And these robots are used in various applications in our day to day life. these artificial BUG BOTS are normally used in national parks to study the life style of various animals and birds. Nowadays these artificial bug bots are used by scientists to send them to the other planet and to study conditions present over there. Where the human beings are not able to go, there we can send these artificial robot to study the condition over there. 
+By observing how insects behave, work and all that, engineers made some innovations to create artificial insect robot. And these robots are used in various applications in our day to day life. These artificial BUG BOTS are normally used in national parks to study the life style of various animals and birds. Nowadays these artificial bug bots are used by scientists to send them to the other planet and to study conditions present over there. Where the human beings are not able to go, there we can send these artificial robot to study the condition over there.<br>
+
+Nowadays indian army is also taking help of engineers to build such robots. Through this they are making use of these robotic creatures for the purpose of defence. Through this it has became very easy to prepare and for the defence purpose.   
 
 
- 
+
+![This is how the robotic ant look like](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSafI3HdeJsuhfFuYdCafv7fkZVpRCeoVJsnbDj_MRdswuEnyKY6Q)
+This is how the robotic ant look like,
+ fig.01[1]
 
 
 
