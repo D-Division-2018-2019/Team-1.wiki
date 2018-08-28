@@ -104,9 +104,9 @@ Fig.4[4]
 
 2.Ant robotics is a special case of swarm robotics. Swarm robots are simple robots with limited sensing and computational capabilities. This makes it feasible to deploy teams of swarm robots and take advantage of the resulting fault tolerance and parallelism. Swarm robots cannot use conventional planning methods due to their limited sensing and computational capabilities. Thus, their behavior is often driven by local interactions. 
 
-!(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc)
+!)(https://encrypted-tbn0.gstatic.com/images?q=tbn:AN
+d9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc)
 Fig.5[5]
-
 
 3.One day these artificial robotic ants will replace all the workers in factury.Such robots are available presently in society.It is helping in a very large scale to human being.
 
@@ -145,5 +145,16 @@ Fig.7[7]
 |8      |Battery        |200
 
 Total	3450/-
+
+# REFERENCE
+1.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSafI3HdeJsuhfFuYdCafv7fkZVpRCeoVJsnbDj_MRdswuEnyKY6Q<br>
+2.http://www.supermommy.com.sg/wp-content/uploads/2014/06/3.jpg<br>
+3.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmPxPCWBIuG7oCMjD8ISRpUBU8p2agcM8GZKLYZY3LloNeGnUMQ<br>
+4.https://www.festo.com/group/en/repo/assets/00257-bionicants-1532x900px.jpg<br>
+5.https://encrypted-tbn0.gstatic.com/images?q=tbn:AN
+d9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc<br>
+6.https://assets.entrepreneur.com/article/1428089124_ants.gif<br>
+7.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE<br>
+
 
 
