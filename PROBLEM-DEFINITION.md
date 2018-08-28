@@ -21,13 +21,16 @@
 |10    |What are the other features would you like to expect|Establish fuction
 
 1.1 Identify client's objectives
+
 Prepare a list of design objectives
-|Sl.No.|Objectives
-|------|----------
-|01	|Should be wireless(Bluetooth/Wi-Fi)
-|02	|Should be portable
-|03	|Should typically look like scorpion
-|04	|Last for a long time
+
+|Sl.No.|objectives|
+|------|----------|
+|01    |should be wireless|
+|02    |should be portable|
+|03    |should typically look like|
+|04    |last for long time|
+              
 
 1.2 Prioritze the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
