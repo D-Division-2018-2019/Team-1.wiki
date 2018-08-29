@@ -11,72 +11,82 @@
 
 |Sl.No.|Questions such as|This questions helps the designer to 
 |------|-----------------|------------------------------------
-|01    |What should be the size of ROBOT|Identify constraint
-|02    |What should be the weight of ROBOT|Identify constraint
-|03    |What should be the cost of ROBOT|Identify constraint
-|04    |How should be control ROBOT |Establish objective
-|05    |It should be stable or movable|Estalish objective
-|06    |How should the robot look like	|Establish objective
+|01    |What should be the size of Ant robot|Identify constraint
+|02    |what should be the cost|Identify constraint
+|03    |what weight will you prefer for Ant robot|Identify constraint
+|04    |is it should be wireless or with wire|Establish objective
+|05    |Is it should be stable or movable|Estalish function
+|06    |any extra work u expect from Ant robot|Establish function
 |07	|How long should it work	|Establish objective
 |08    |Which material would you like to use|Establish objective
-|09    |What should be the motion parameters|Establish function
-|10    |What are the other features would you like to expect|Establish fuction
+|09    |What are the other features would you like to expect|Establish fuction
+
+
+# Some of information fro Lit.Survey
+
+|Sl.No.|Information from Lit.survey|Recquirements
+|------|---------------------------|-------------
+|01    |In order to make the robot movable what we can use|By using Servo motors we can do it
+|02    |If the robot is moving automatically how it can make|By the help of programming and certain sensors
+|03    |The maximum amount of weight that it can carry|It can carry upto 5-6 gram of weight
+
+
+
 
 1.1 Identify client's objectives
 
-Prepare a list of design objectives
+# List of design objectives:
 
 |Sl.No.|objectives|
 |------|----------|
-|01    |should be wireless|
-|02    |should be portable|
-|03    |should typically look like|
-|04    |last for long time|
+|01    |Wireless |
+|02    |move for long time|
+|03    |should typically look like ant|
+|04    |made of Fiber|
               
 
-1.2 Prioritze the identified design objectives
-Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Objectives    |Portable	|Wireless	|Look	|Long life	|Score
-|--------------|----------------|---------------|-------|---------------|-----
-|Portable	|***	|0	|0	|1	|1
-|Wireless	|1	|***	|1	|1	|3
-|Look	|1	|0	|***	|1	|2
-|Long life	|0	|0	|0	|***	|0
+# 1.2 Priority among various objectives is set through a technique called **Pair-wise Comparison Chart (PCC)**
+
+|Objectives    |Automatic|long time|shape|material|Score
+|--------------|--------|---------|-----|--------|-----
+|Automatic     |***	|0	  |1	|0	 |1
+|long time     |1	|***	  |1	|0	 |2
+|Shape         |0 	|0	  |***	|0	 |0
+|material      |1	|1	  |1	|***	 |3
 
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1. Wireless
-2. Look
-3. Portable
-4. Last for a long time
+1. Material
+2. Long time
+3. Automatic
+4. Shape
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
+_As per opinion of Client and the survey that we made  problem definition is formulated as follows:_
 
 # Problem Definition version1.1
-Design a wireless robot that LOOK like a BUG. It must be portable and last for a long time.
+**Design a movable Robotic ant made up of Fiber material that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.**
+
 
 # 1.3 Identify constraints
-* ROBOT making cost should be less than 4,000/-.
-* it should be small in size.
-* Its weight must be under 1kg.
+* Robot should of size within 15cm.length and 10cm.breadth.
+* The cost must be within Rs.4,000/-
+* Its weight must be under 500gm.
 
 # Problem Definition version 1.2
-Design a wireless robot that look like a bug.It must be portable and last for a lng time.
-Also the making of the robot should not cost more than Rs. 4,000/-.It should be small in size and weight of less than 1kg.
+**Design a movable Robotic ant made up of Fiber material that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
+
 
 # 1.4 Establish functions
-* it moves Forward and Backward.
-* it is made up fiber material.
+* IT should be movable automatically.
+* It will carry a weight of minimum 5gm.
 * it has LED lights.
-* It can rotate.
+* It can hold the things by its antenna.
 
 # Problem Definition version 1.3
-Design a wireless robot that look like a bug.it must be portable and last for long time.
-also the making of the robot should not cost more than Rs.4,000/-.It should be small in size and weight of less than 1kg.
-The robot shuld move forward as well as backward.The body of the robot is made up of fiber material.
-Eyes have the LED lights and also it is rotatable.
+**Design a movable Robotic ant made up of Fiber material that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.It must move automatically with the battery.The ant must carry a weight of minimum 5gm.and also it can hold the things by its antenna.it also includes LED lights.**
+
 
 
 
