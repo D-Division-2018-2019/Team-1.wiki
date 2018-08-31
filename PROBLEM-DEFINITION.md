@@ -39,34 +39,34 @@
 
 |Sl.No.|objectives|
 |------|----------|
-|01    |Wireless |
-|02    |move for long time|
-|03    |should typically look like ant|
-|04    |made of Fiber|
+|01    |Automatic |
+|02    |long time|
+|03    |Shaps|
+|04    |Compactability |
               
 
 
 # 1.2 Priority among various objectives is set through a technique called **Pair-wise Comparison Chart (PCC)**
 
-|Objectives    |Automatic|long time|shape|material|Score
+|Objectives    |Automatic|long time|shape|       |Score
 |--------------|--------|---------|-----|--------|-----
 |Automatic     |***	|0	  |1	|0	 |1
 |long time     |1	|***	  |1	|0	 |2
 |Shape         |0 	|0	  |***	|0	 |0
-|material      |1	|1	  |1	|***	 |3
+|Compactibility|1	|1	  |1	|***	 |3
 
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1. Material
+1. Compactibility
 2. Long time
 3. Automatic
 4. Shape
 
 _As per opinion of Client and the survey that we made  problem definition is formulated as follows:_
 
-# Problem Definition version1.1
-**Design a movable Robotic ant made up of Fiber material that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.**
+# Problem Definition version 1.1
+**Design a movable Robotic ant  that keep working for long time.It should be move automatically (wireless) and typically look like an Ant.The instruments that are going to be fixed are compactly arranged. So that it could be obtained in small sized which is compertable to use. **
 
 
 # 1.3 Identify constraints
@@ -75,17 +75,17 @@ _As per opinion of Client and the survey that we made  problem definition is for
 * Its weight must be under 500gm.
 
 # Problem Definition version 1.2
-**Design a movable Robotic ant made up of Fiber material that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
+**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
 
 
 # 1.4 Establish functions
 * IT should be movable automatically.
-* It will carry a weight of minimum 5gm.
-* it has LED lights.
-* It can hold the things by its antenna.
+* It will lift the weight.
+* It should have movable antina.
+
 
 # Problem Definition version 1.3
-**Design a movable Robotic ant made up of Fiber material that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.It must move automatically with the battery.The ant must carry a weight of minimum 5gm.and also it can hold the things by its antenna.it also includes LED lights.**
+**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm .It must move automatically with the battery.The ant must contain moveble antinas.**
 
 
 
