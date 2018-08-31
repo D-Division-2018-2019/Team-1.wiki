@@ -80,12 +80,12 @@ _As per opinion of Client and the survey that we made  problem definition is for
 
 # 1.4 Establish functions
 * IT should be movable automatically.
-* It will lift the weight.
-* It should have movable antina.
-
+* It will lift the object.
+* It should have tilting antenna.
+* It should able to move left, right, front and back. 
 
 # Problem Definition version 1.3
-**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm .It must move automatically with the battery.The ant must contain moveble antinas.**
+**Design a movable Robotic ant that keep working for long time.It should be move automatically (wireless)and typically look like an Ant.The robot size should be of 15cm. In length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm. It should be able to move in different directions. It must move automatically with the battery.The ant must contain tilting antenna.** 
 
 
 
