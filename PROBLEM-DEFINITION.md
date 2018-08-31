@@ -42,26 +42,26 @@
 |01    |Automatic |
 |02    |long time|
 |03    |Shaps|
-|04    |Compactability |
+|04    |Compact|
               
 
 
 # 1.2 Priority among various objectives is set through a technique called **Pair-wise Comparison Chart (PCC)**
 
-|Objectives    |Automatic|long time|shape|       |Score
+|Objectives    |Automatic|long time|Aesthetically pleasing|compact  |Score
 |--------------|--------|---------|-----|--------|-----
 |Automatic     |***	|0	  |1	|0	 |1
 |long time     |1	|***	  |1	|0	 |2
-|Shape         |0 	|0	  |***	|0	 |0
-|Compactibility|1	|1	  |1	|***	 |3
+|Aesthetically pleasing|0 	|0	  |***	|0	 |0
+|Compact       |1	|1	  |1	|***	 |3
 
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1. Compactibility
+1. Compact
 2. Long time
 3. Automatic
-4. Shape
+4. Aesthetically pleasing
 
 _As per opinion of Client and the survey that we made  problem definition is formulated as follows:_
 
