@@ -96,7 +96,7 @@ Fig.3[3]
 
 # Direct solutions available for project
 
-1.For the BionicANTs, Festo has not only taken the delicate anatomy of the natural ant as a role model. For the first time, the cooperative behaviour of the creatures is also transferred to the world of technology using complex control algorithms.
+1.For the BionicANTs, Festo has not only taken the delicate autonomy of natural ant as a role model. For the first time, the cooperative behaviour of the creatures is also transferred to the world of technology using complex control algorithms.
 [4]
 
 !(https://www.festo.com/group/en/repo/assets/00257-bionicants-1532x900px.jpg)
@@ -105,28 +105,28 @@ Fig.4[4]
 2.Ant robotics is a special case of swarm robotics. Swarm robots are simple robots with limited sensing and computational capabilities. This makes it feasible to deploy teams of swarm robots and take advantage of the resulting fault tolerance and parallelism. Swarm robots cannot use conventional planning methods due to their limited sensing and computational capabilities. Thus, their behavior is often driven by local interactions. 
 
 !)(https://encrypted-tbn0.gstatic.com/images?q=tbn:AN
-d9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc)
+d9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc.jpg)
 Fig.5[5]
 
 3.One day these artificial robotic ants will replace all the workers in factury.Such robots are available presently in society.It is helping in a very large scale to human being.
 
-!(https://assets.entrepreneur.com/article/1428089124_ants.gif)
+!(https://assets.entrepreneur.com/article/1428089124_ants.gif.jpg)
 Fig.6[6]
 
 4.Robotic ants are also available for the entertainment purpose and as toys for kids.
-!(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE)
+!(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE.jpg)
 Fig.7[7]
 
 # Relevant ideas about market products
 
 **Robotic ant available in online market**
-* !(https://images-na.ssl-images-amazon.com/images/I/41AtdlykuQL._AC_US218)
+* !(https://images-na.ssl-images-amazon.com/images/I/41AtdlykuQL._AC_US218_.jpg)
 **Ant that is of electric available in market** 
-* 1R56!(https://images-na.ssl-images-amazon.com/images/I/4GYT0uL._AC_US218)
+* 1R56!(https://images-na.ssl-images-amazon.com/images/I/4GYT0uL._AC_US218_.jpg)
 **Robotic ant toys for kids used for entertainment purpose**
 * !(https://rukminim1.flixcart.com/image/612/612/jlcmavk0/action-figure/z/f/d/ant-hex-bug-original-imaf8g4qzkzrt6qv.jpeg?q=70)
 * !( https://rukminim1.flixcart.com/image/612/612/jf1fafk0/learning-toy/h/j/f/wenasi-1-pc-educational-solar-powered-ant-robot-toy-gadget-gift-original-imaf3hayetynsp3a.jpeg?q=70)
-* !(https://images-na.ssl-images-amazon.com/images/I/411muIuwV4L._AC_US218)
+* !(https://images-na.ssl-images-amazon.com/images/I/411muIuwV4L._AC_US218_.jpg)
 
                                                
                          	      
@@ -147,14 +147,20 @@ Fig.7[7]
 Total	3450/-
 
 # REFERENCE
-1.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSafI3HdeJsuhfFuYdCafv7fkZVpRCeoVJsnbDj_MRdswuEnyKY6Q<br>
-2.http://www.supermommy.com.sg/wp-content/uploads/2014/06/3.jpg<br>
-3.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmPxPCWBIuG7oCMjD8ISRpUBU8p2agcM8GZKLYZY3LloNeGnUMQ<br>
-4.https://www.festo.com/group/en/repo/assets/00257-bionicants-1532x900px.jpg<br>
-5.https://encrypted-tbn0.gstatic.com/images?q=tbn:AN
+1.The robotic ant looks like https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSafI3HdeJsuhfFuYdCafv7fkZVpRCeoVJsnbDj_MRdswuEnyKY6Q<br>
+
+2.The ant that avilable in market http://www.supermommy.com.sg/wp-content/uploads/2014/06/3.jpg<br>
+
+3.Bug bot https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmPxPCWBIuG7oCMjD8ISRpUBU8p2agcM8GZKLYZY3LloNeGnUMQ<br>
+
+4.Deligate anatomy of natural ant https://www.festo.com/group/en/repo/assets/00257-bionicants-1532x900px.jpg<br>
+
+5.Ant robotics is a special case of swarm robotics https://encrypted-tbn0.gstatic.com/images?q=tbn:AN
 d9GcQQpEsTOtqo5NEEgV8lTdsVasgqCPdgymhJGKifrvgnjnPa1jzc<br>
-6.https://assets.entrepreneur.com/article/1428089124_ants.gif<br>
-7.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE<br>
+
+6.robotic ants will replace all the workers https://assets.entrepreneur.com/article/1428089124_ants.gif<br>
+
+7.toys for kids https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztDsflZj78CsAp1YxPlzszJCmp1m93kYn5XcnyVONlYo7NEUE<br>
 
 
 
