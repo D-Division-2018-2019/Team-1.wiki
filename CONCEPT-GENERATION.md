@@ -34,3 +34,18 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |2       |Gives signal to move forward|Moves forward|
 |3|Gives signal to move right        |Moves right|
 
+3.Pick and place the objects:
+
+|Sl.no   | User                      |System                 |
+|--------|---------------------------|-----------------------|
+|1|Instruct to pick|Picks the object|
+|2|Instruct to keep |Keeps the object|
+
+4.Replacement of battery:
+
+|Sl.no   | User                      |System                 |
+|--------|---------------------------|-----------------------|
+|1|Remove old battery              |           |
+|2|Replace new battery            |Starts working |
+
+
