@@ -64,3 +64,6 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |4.Direction|left |Right|Straight|
 
 # TASK 2.5: USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
+
+
+![screenshot 12](https://user-images.githubusercontent.com/42562641/45235245-e3993380-b2f5-11e8-861b-7e0c79fd006e.png)
