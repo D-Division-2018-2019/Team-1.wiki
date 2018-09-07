@@ -1,9 +1,13 @@
 # Phase 2: CONCEPTUAL DESIGN
 
 **1.DESIGN IDEA-1**
+
+![screenshot 28](https://user-images.githubusercontent.com/42562641/45240009-d33c8500-b304-11e8-9e75-ad3b6458a161.png)
+
 * Ant could be able to move with the help of electricity.
 * Due to the conection through wire, it is able to move in given area only.
 * Movement in plane surface.
+
 
 **2.DESIGN IDEA-2**
 * Movement through wheels.
