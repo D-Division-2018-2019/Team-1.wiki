@@ -18,6 +18,9 @@
 * Small and segmented jaws.
 
 **3.DESIGN IDEA-3**
+
+![screenshot 27](https://user-images.githubusercontent.com/42562641/45240207-6b3a6e80-b305-11e8-999f-13c3e3b01b8d.png)
+
 * Large jaws.
 * Controlled by remote.
 * Can move in any kind of surface.
