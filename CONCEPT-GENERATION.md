@@ -48,4 +48,6 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |1|Remove old battery              |           |
 |2|Replace new battery            |Starts working |
 
+# 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user action).
+
 
