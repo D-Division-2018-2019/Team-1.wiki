@@ -1,8 +1,8 @@
 # Designers
 1. Shreyas Katti (412)
 2. Varun Hiremath (439)
-3. Malhar K (458)
-4. Prasad B (463)
+3. Malhar Kulkarni (458)
+4. Prasad Basaragi (463)
 
 # Clients:**Sanjeev Kavale (prof.) , Madhu A.**
 
