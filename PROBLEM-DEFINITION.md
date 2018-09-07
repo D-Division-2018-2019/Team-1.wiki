@@ -70,12 +70,12 @@ _As per opinion of Client and the survey that we made  problem definition is for
 
 
 # 1.3 Identify constraints
-* Robot should of size within 15cm.length and 10cm.breadth.
+* Robot should of size within 10cm.length and 5cm.breadth.
 * The cost must be within Rs.4,000/-
 * Its weight must be under 500gm.
 
 # Problem Definition version 1.2
-**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 10cm.in length and 15cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
+**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 10cm.in length and 5cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
 
 
 # 1.4 Establish functions
@@ -85,7 +85,7 @@ _As per opinion of Client and the survey that we made  problem definition is for
 * It should able to move left, right, front and back. 
 
 # Problem Definition version 1.3
-**Design a movable Robotic ant that keep working for long time.It should be move automatically (wireless)and typically look like an Ant.The robot size should be of 15cm. In length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm. It should be able to move in different directions. It must move automatically with the battery.The ant must contain tilting antenna.** 
+**Design a movable Robotic ant that keep working for long time.It should be move automatically (wireless)and typically look like an Ant.The robot size should be of 10cm. In length and 5cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm. It should be able to move in different directions. It must move automatically with the battery.The ant must contain tilting antenna.** 
 
 
 
