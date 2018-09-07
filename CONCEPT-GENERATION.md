@@ -18,7 +18,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 *  It should able to move left, right, front and back.
 
 2.3.1 List the tasks (actions performed by the user) associated with each of the functions.
-1.Switch on/off:
+**1.Switch on/off:**
 
 |Sl.no   | User                      |System                 |
 |--------|---------------------------|-----------------------|
@@ -26,7 +26,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |        |                              |Starts working      |
 |2       |Switch off button          |Stops working          |
 
-2. MOvement:
+**2. Movement:**
 
 |Sl.no   | User                      |System                 |
 |--------|---------------------------|-----------------------|
@@ -34,14 +34,14 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |2       |Gives signal to move forward|Moves forward|
 |3|Gives signal to move right        |Moves right|
 
-3.Pick and place the objects:
+**3.Pick and place the objects:**
 
 |Sl.no   | User                      |System                 |
 |--------|---------------------------|-----------------------|
 |1|Instruct to pick|Picks the object|
 |2|Instruct to keep |Keeps the object|
 
-4.Replacement of battery:
+**4. Replacement of battery:**
 
 |Sl.no   | User                      |System                 |
 |--------|---------------------------|-----------------------|
