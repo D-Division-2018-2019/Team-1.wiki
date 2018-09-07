@@ -75,7 +75,7 @@ _As per opinion of Client and the survey that we made  problem definition is for
 * Its weight must be under 500gm.
 
 # Problem Definition version 1.2
-**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 15cm.in length and 10cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
+**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 10cm.in length and 15cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
 
 
 # 1.4 Establish functions
