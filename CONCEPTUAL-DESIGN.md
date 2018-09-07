@@ -26,6 +26,9 @@
 * Can move in any kind of surface.
 
 **4.DESIGN IDEA-4**
+
+![screenshot 29](https://user-images.githubusercontent.com/42562641/45240249-97ee8600-b305-11e8-91fb-cb4782a44dc9.png)
+
 * Battery inserted ant.
 * Automated movement.
 * Can lift the weight.
