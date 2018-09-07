@@ -17,3 +17,20 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 *  It should have tilting antenna.
 *  It should able to move left, right, front and back.
 
+2.3.1 List the tasks (actions performed by the user) associated with each of the functions.
+1.Switch on/off:
+
+|Sl.no   | User                      |System                 |
+|--------|---------------------------|-----------------------|
+|1       |Switch on button           |Energy flows           |
+|        |                              |Starts working      |
+|2       |Switch off button          |Stops working          |
+
+2. MOvement:
+
+|Sl.no   | User                      |System                 |
+|--------|---------------------------|-----------------------|
+|1       |Gives signal to move left  |Moves left             |
+|2       |Gives signal to move forward|Moves forward|
+|3|Gives signal to move right        |Moves right|
+
