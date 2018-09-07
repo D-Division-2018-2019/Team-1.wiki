@@ -10,6 +10,9 @@
 
 
 **2.DESIGN IDEA-2**
+
+![screenshot 26](https://user-images.githubusercontent.com/42562641/45240153-39c1a300-b305-11e8-9bcb-61b74209965e.png)
+
 * Movement through wheels.
 * Capable to move in plane surface.
 * Small and segmented jaws.
