@@ -45,7 +45,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 # 2.3.2 the glass box representation of the system in terms of functional blocks.
 
-
+![screenshot 32](https://user-images.githubusercontent.com/42562641/45250464-5edc0300-b351-11e8-9308-2ed52b933714.png)
 
 
 
