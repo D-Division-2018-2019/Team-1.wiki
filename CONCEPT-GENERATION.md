@@ -6,7 +6,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |--------|--------------------------|------------------------|
 | 1      |Switch on\off             |Starts\Stops working    |
 | 2      |Battery                   |Body movement           |
-| 3      |Programming               |Antenna movement        |
+| 3      |Sencer              |Antenna movement        |
 
 
 ![screenshot 13](https://user-images.githubusercontent.com/42562641/45229254-fce4b480-b2e2-11e8-8543-aa87de573dbe.png)
@@ -64,4 +64,3 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 # TASK 2.5: USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
 
 
-![screenshot 12](https://user-images.githubusercontent.com/42562641/45235245-e3993380-b2f5-11e8-861b-7e0c79fd006e.png)
