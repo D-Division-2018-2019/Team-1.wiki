@@ -11,6 +11,10 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 ![screenshot 13](https://user-images.githubusercontent.com/42562641/45229254-fce4b480-b2e2-11e8-8543-aa87de573dbe.png)
 
+# USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
+
+![screenshot 34](https://user-images.githubusercontent.com/42562641/45250644-01e24c00-b355-11e8-997a-deb0d66e1e14.png)
+
 # List the tasks (actions performed by the user) associated with each of the functions.
 
 **1.Switch on/off:**
@@ -61,9 +65,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |6.Indication to start|Light|Sound|Vibration|
 |7.Working |Battery|Electricity|solar|
 
-# USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
-!
-![screenshot 34](https://user-images.githubusercontent.com/42562641/45250644-01e24c00-b355-11e8-997a-deb0d66e1e14.png)
+
 
 
 
