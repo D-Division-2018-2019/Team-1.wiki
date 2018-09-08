@@ -1,4 +1,4 @@
-# TASK 2.1:PROBLEM DEFENATION
+# TASK 2.1:PROBLEM DEFINATION
 Design a movable Robotic ant that keep working for long time.It should be move automatically (wireless)and typically look like an Ant.The robot size should be of 10cm. In length and 5cm. In breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm. It should be able to move in different directions. It must move automatically with the battery.The ant must contain tilting antenna.
 
 # TASK 2.2:List the input, output of the system and represent black box model.
@@ -10,12 +10,6 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 
 ![screenshot 13](https://user-images.githubusercontent.com/42562641/45229254-fce4b480-b2e2-11e8-8543-aa87de573dbe.png)
-
-# TASK 2.3:List of the functions of the system.
-* IT should be movable automatically.
-*  It will lift the object.
-*  It should have tilting antenna.
-*  It should able to move left, right, front and back.
 
 # 2.3.1 List the tasks (actions performed by the user) associated with each of the functions.
 
