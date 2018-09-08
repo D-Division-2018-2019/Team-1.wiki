@@ -1,7 +1,7 @@
-# TASK 2.1:PROBLEM DEFINATION
+# PROBLEM DEFINATION
 Design a movable Robotic ant that keep working for long time.It should be move automatically (wireless)and typically look like an Ant.The robot size should be of 10cm. In length and 5cm. In breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm. It should be able to move in different directions. It must move automatically with the battery.The ant must contain tilting antenna.
 
-# TASK 2.2:List the input, output of the system and represent black box model.
+# List the input, output of the system and represent black box model.
 |  SL.NO |    INPUTS                |       OUTPUT           |
 |--------|--------------------------|------------------------|
 | 1      |Switch on\off             |Starts\Stops working    |
@@ -11,7 +11,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 ![screenshot 13](https://user-images.githubusercontent.com/42562641/45229254-fce4b480-b2e2-11e8-8543-aa87de573dbe.png)
 
-# 2.3.1 List the tasks (actions performed by the user) associated with each of the functions.
+# List the tasks (actions performed by the user) associated with each of the functions.
 
 **1.Switch on/off:**
 
@@ -43,13 +43,13 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |1|Remove old battery              |           |
 |2|Replace new battery            |Starts working |
 
-# 2.3.2 the glass box representation of the system in terms of functional blocks.
+# The glass box representation of the system in terms of functional blocks.
 
 ![screenshot 32](https://user-images.githubusercontent.com/42562641/45250464-5edc0300-b351-11e8-9308-2ed52b933714.png)
 
 
 
-# TASK 2.4: MORPHOLOGICAL CHART by exploring the other alternative means of achieving the function.
+# MORPHOLOGICAL CHART by exploring the other alternative means of achieving the function.
 
 |FUNCTIONS    | MEAN 1 | MEAN 2|MEAN 3|
 |--------------|----------|------------|---------------|
@@ -61,6 +61,6 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |6.Indication to start|Light|Sound|Vibration|
 |7.Working |Battery|Electricity|solar|
 
-# TASK 2.5: USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
+# USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
 
 
