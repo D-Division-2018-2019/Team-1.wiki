@@ -100,9 +100,9 @@ The best concept selected is
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|4           |Automatic  |             |                                         |
-|             |Long time|              |                                         |
-|            |Aesthetically pleasing|         |                                     |
-|             |Compact|               |                 |                                |
-|           |Cost|            |            |                                        |
+|4           |Automatic  | ++            |As there is presence of both wheels and legs it can move easily.|
+|             |Long time|+              |As compared to datum it requires less power. |
+|            |Aesthetically pleasing|++         |It will looks like actual ant as compared to datum.|
+|             |Compact|+               |Due to linkage mechanism it is compact to move.|
+|           |Cost| -           |Due to the complex materials used in this that cost is high compared to datum.|
 
