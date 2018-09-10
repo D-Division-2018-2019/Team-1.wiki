@@ -61,16 +61,16 @@
 
 |OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2| DESIGN IDEA 3|DESIGN IDEA 4|
 |----------|-------------|-------------|--------------|-------------|
-|Automatic | | |Datum|  |
-|Long time|   |  | Datum|  |
-|Aesthetically pleasing|   |   |Datum |  |
-|Compact|  |   |Datum|  |
-|Cost  |    |   |Datum|    |
-|+Score|    |    |    |    |
-|-Score|     |    |    |    |
-|Total|      |     | 0   |    |
+|Automatic |+ |+ |Datum|++  |
+|Long time|  - | ++ | Datum|+  |
+|Aesthetically pleasing|-   | +  |Datum |++  |
+|Compact|+  |  - |Datum| + |
+|Cost  |+    | +  |Datum| -   |
+|+Score|22    | 33   |0 |   37    |
+|-Score|  12   | 9   | 0   |7    |
+|Total| 10     | 24    | 0   | 30   |
 
-The best concept selected is
+**The best concept selected is  Design idea 4.**
 
 **JUSTIFICATION:**
 
