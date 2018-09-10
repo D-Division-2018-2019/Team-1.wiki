@@ -65,6 +65,11 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |6.Indication to start|Light|Sound|Vibration|
 |7.Motion |six legged mechanism |Wheel mechanism |Linkage mechanism |
 
+# GLASS BOX CLUSTERING
+
+![screenshot 42](https://user-images.githubusercontent.com/42562641/45315262-90bbb800-b551-11e8-81cb-9f427920df31.png)
+
+
 
 
 
