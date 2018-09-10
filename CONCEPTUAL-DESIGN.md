@@ -5,10 +5,10 @@
 
 
 
-
-* Ant could be able to move with the help of electricity.
-* Due to the conection through wire, it is able to move in given area only.
-* Movement in plane surface.
+* It includes battery for movement.
+* Motion by wheels.
+* It has small jaws.
+* Movable in plane surface.
 
 
 **2.DESIGN IDEA-2**
@@ -17,18 +17,16 @@
 
 
 
-
-* Movement through wheels.
-* Capable to move in plane surface.
-* Small and segmented jaws.
+* Ant could be able to move with the help of electricity.
+* Due to the connection through wire it is able to move in give area only.
+* Movement in plane surface.
 
 **3.DESIGN IDEA-3**
 ![screenshot 37](https://user-images.githubusercontent.com/42562641/45310198-47646c00-b543-11e8-94e7-f3176cd0ed75.png)
 
-
-* Large jaws.
-* Controlled by remote.
-* Can move in any kind of surface.
+* It includes roller belt for motion.
+* Segmented jaws.
+* Energy supply through battery.
 
 **4.DESIGN IDEA-4**
 
@@ -39,6 +37,7 @@
 * Automated movement.
 * Can lift the weight.
 * Movement in any kind of surface.
+* Includes both legs and wheels.
 
 # Below are the identified and prioritised objectives:
 1. Automatic
