@@ -58,12 +58,12 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |FUNCTIONS    | MEAN 1 | MEAN 2|MEAN 3|
 |--------------|----------|------------|---------------|
 |1.Movement|Wheel|legs|scrolling|
-|2.Object lifting|From jaws     |From antenna             |Form legs        |
-|3.Tilting antenna|Side by side|Up and down|rotate|
-|4.Direction|left |Right|Straight|
+|2.Object lifting|From jaws     |From antenna             |Form claws        |
+|3.Tilting antenna|Crank rocker|Double crank|Double rocker|
+|4.Direction|left |Right|Forward|
 |5.Accept the signal|Remote|Bluetooth| Wi-Fi|
 |6.Indication to start|Light|Sound|Vibration|
-|7.Working |Battery|Electricity|solar|
+|7.Motion |six legged mechanism |Wheel mechanism |Linkage mechanism |
 
 
 
