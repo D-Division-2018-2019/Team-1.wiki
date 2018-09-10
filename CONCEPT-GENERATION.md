@@ -67,7 +67,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 # GLASS BOX CLUSTERING
 
-![screenshot 42](https://user-images.githubusercontent.com/42562641/45315262-90bbb800-b551-11e8-81cb-9f427920df31.png)
+![screenshot 44](https://user-images.githubusercontent.com/42562641/45315566-5f8fb780-b552-11e8-81aa-260e7e635dd9.png)
 
 
 
