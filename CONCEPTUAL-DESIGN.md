@@ -41,7 +41,7 @@
 1. Compact
 1. Cost
 
-Weightage for the stated objectives:
+**Weightage for the stated objectives:**
 
 |OBJECTIVES     |WEIGHTAGE|
 |---------------|---------|
@@ -50,3 +50,53 @@ Weightage for the stated objectives:
 |Aesthetically pleasing|4|
 |Compact|9|
 |Cost|7|
+
+# PUGH CHART
+
+|OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2| DESIGN IDEA 3|DESIGN IDEA 4|
+|----------|-------------|-------------|--------------|-------------|
+|Automatic | | |Datum|  |
+|Long time|   |  | Datum|  |
+|Aesthetically pleasing|   |   |Datum |  |
+|Compact|  |   |Datum|  |
+|Cost  |    |   |Datum|    |
+|+Score|    |    |    |    |
+|-Score|     |    |    |    |
+|Total|      |     | 0   |    |
+
+The best concept selected is
+
+**JUSTIFICATION:**
+
+|Design idea no.|Objective|Score given|             Justification|
+|----------------|----------|-----------|---------------------------------|
+|1           |Automatic  |             |                                         |
+|             |Long time|              |                                         |
+|            |Aesthetically pleasing|         |                                     |
+|             |Compact|               |                 |                                |
+|           |Cost|            |            |                                        |
+
+|Design idea no.|Objective|Score given|             Justification|
+|----------------|----------|-----------|---------------------------------|
+|2          |Automatic  |             |                                         |
+|             |Long time|              |                                         |
+|            |Aesthetically pleasing|         |                                     |
+|             |Compact|               |                 |                                |
+|           |Cost|            |            |                                        |
+
+|Design idea no.|Objective|Score given|             Justification|
+|----------------|----------|-----------|---------------------------------|
+|3          |Automatic  |             |                                         |
+|             |Long time|              |                                         |
+|            |Aesthetically pleasing|         |                                     |
+|             |Compact|               |                 |                                |
+|           |Cost|            |            |                                        |
+
+|Design idea no.|Objective|Score given|             Justification|
+|----------------|----------|-----------|---------------------------------|
+|4           |Automatic  |             |                                         |
+|             |Long time|              |                                         |
+|            |Aesthetically pleasing|         |                                     |
+|             |Compact|               |                 |                                |
+|           |Cost|            |            |                                        |
+
