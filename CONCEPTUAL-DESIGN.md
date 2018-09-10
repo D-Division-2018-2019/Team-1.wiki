@@ -32,6 +32,7 @@
 
 **4.DESIGN IDEA-4**
 
+![screenshot 40](https://user-images.githubusercontent.com/42562641/45310347-9ad6ba00-b543-11e8-83b0-a15bb45b5f8b.png)
 
 
 * Battery inserted ant.
