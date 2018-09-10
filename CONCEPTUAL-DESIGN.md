@@ -2,7 +2,7 @@
 
 **1.DESIGN IDEA-1**
 
-![screenshot 28](https://user-images.githubusercontent.com/42562641/45240009-d33c8500-b304-11e8-9e75-ad3b6458a161.png)
+
 
 * Ant could be able to move with the help of electricity.
 * Due to the conection through wire, it is able to move in given area only.
@@ -11,7 +11,7 @@
 
 **2.DESIGN IDEA-2**
 
-![screenshot 26](https://user-images.githubusercontent.com/42562641/45240153-39c1a300-b305-11e8-9bcb-61b74209965e.png)
+
 
 * Movement through wheels.
 * Capable to move in plane surface.
@@ -19,7 +19,6 @@
 
 **3.DESIGN IDEA-3**
 
-![screenshot 27](https://user-images.githubusercontent.com/42562641/45240207-6b3a6e80-b305-11e8-999f-13c3e3b01b8d.png)
 
 * Large jaws.
 * Controlled by remote.
@@ -27,7 +26,7 @@
 
 **4.DESIGN IDEA-4**
 
-![screenshot 29](https://user-images.githubusercontent.com/42562641/45240249-97ee8600-b305-11e8-91fb-cb4782a44dc9.png)
+
 
 * Battery inserted ant.
 * Automated movement.
