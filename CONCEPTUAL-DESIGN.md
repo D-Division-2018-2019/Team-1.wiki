@@ -33,3 +33,20 @@
 * Automated movement.
 * Can lift the weight.
 * Movement in any kind of surface.
+
+# Below are the identified and prioritised objectives:
+1. Automatic
+1. Long time
+1. Aesthetically pleasing
+1. Compact
+1. Cost
+
+Weightage for the stated objectives:
+
+|OBJECTIVES     |WEIGHTAGE|
+|---------------|---------|
+|Automatic|6|
+|Long time|8|
+|Aesthetically pleasing|4|
+|Compact|9|
+|Cost|7|
