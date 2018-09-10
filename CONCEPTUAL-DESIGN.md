@@ -84,19 +84,19 @@ The best concept selected is
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|2          |Automatic  |             |                                         |
-|             |Long time|              |                                         |
-|            |Aesthetically pleasing|         |                                     |
-|             |Compact|               |                 |                                |
-|           |Cost|            |            |                                        |
+|2          |Automatic  |+             |As compared to roller belt it is easy to move in any surface.|
+|             |Long time|++              |Due to the presence of electricity the durability is very high.|
+|            |Aesthetically pleasing|+         |As compared to our datum this idea is more pleasing as it includes legs. |
+|             |Compact|-               |Due to wire it is not able to move in larger area.|                                
+|           |Cost|+            |Required materials are very less as compared to datum. |                                       
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|3          |Automatic  |             |                                         |
-|             |Long time|              |                                         |
-|            |Aesthetically pleasing|         |                                     |
-|             |Compact|               |                 |                                |
-|           |Cost|            |            |                                        |
+|3          |Automatic  |-             | -                                        |
+|             |Long time|    -          |  -                                      |
+|            |Aesthetically pleasing|-         |  -                                   |
+|             |Compact|           -    |  -               |                                
+|           |Cost| -           | -           |                                        
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
