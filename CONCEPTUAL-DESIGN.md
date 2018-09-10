@@ -23,6 +23,7 @@
 * Small and segmented jaws.
 
 **3.DESIGN IDEA-3**
+![screenshot 37](https://user-images.githubusercontent.com/42562641/45310198-47646c00-b543-11e8-94e7-f3176cd0ed75.png)
 
 
 * Large jaws.
