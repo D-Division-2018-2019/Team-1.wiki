@@ -76,11 +76,11 @@ The best concept selected is
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|1           |Automatic  |             |                                         |
-|             |Long time|              |                                         |
-|            |Aesthetically pleasing|         |                                     |
-|             |Compact|               |                 |                                |
-|           |Cost|            |            |                                        |
+|1           |Automatic  |+             |As it includes wheels, it can easily move automatically.|
+|             |Long time|-              |Due to the presence of battery rather than current.|
+|            |Aesthetically pleasing|-         |This design includes wheels for moving where as actual ant move by legs.|
+|             |Compact|+               |As it includes wheeis and battery it will be compact for user.|                                
+|           |Cost| +           |Due to the lack of highly complex mechanism the cost is less.|                                        
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
