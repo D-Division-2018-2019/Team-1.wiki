@@ -13,7 +13,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 # USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
 
-![screenshot 34](https://user-images.githubusercontent.com/42562641/45250644-01e24c00-b355-11e8-997a-deb0d66e1e14.png)
+
 
 # List the tasks (actions performed by the user) associated with each of the functions.
 
@@ -48,8 +48,6 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 |2|Replace new battery            |Starts working |
 
 # The glass box representation of the system in terms of functional blocks.
-
-![screenshot 32](https://user-images.githubusercontent.com/42562641/45250464-5edc0300-b351-11e8-9308-2ed52b933714.png)
 
 
 
