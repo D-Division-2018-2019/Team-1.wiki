@@ -8,7 +8,7 @@
 
 * It includes battery for movement.
 * Motion by wheels.
-* It has small jaws.
+* It has big jaws.
 * Movable in plane surface.
 
 
