@@ -1,7 +1,7 @@
 # Phase 2: CONCEPTUAL DESIGN
 
 **1.DESIGN IDEA-1**
-![screenshot 38](https://user-images.githubusercontent.com/42562641/45309848-4bdc5500-b542-11e8-9c12-6ba3ac71ec85.png)
+
 
 
 
