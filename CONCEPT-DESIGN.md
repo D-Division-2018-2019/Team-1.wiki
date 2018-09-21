@@ -70,6 +70,45 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 ![screenshot 44](https://user-images.githubusercontent.com/42562641/45315566-5f8fb780-b552-11e8-81aa-260e7e635dd9.png)
 
 
+# Phase 2: CONCEPTUAL DESIGN
+
+**1.DESIGN IDEA-1**
+
+
+
+* It includes battery for movement.
+* Motion by wheels.
+* It has big jaws.
+* Movable in plane surface.
+
+
+**2.DESIGN IDEA-2**
+
+
+
+
+
+* Ant could be able to move with the help of electricity.
+* Due to the connection through wire it is able to move in give area only.
+* Movement in plane surface.
+
+**3.DESIGN IDEA-3**
+
+
+* It includes roller belt for motion.
+* Segmented jaws.
+* Energy supply through battery.
+
+**4.DESIGN IDEA-4**
+
+
+
+
+* Battery inserted ant.
+* Automated movement.
+* Can lift the weight.
+* Movement in any kind of surface.
+* Includes both legs and wheels.
 
 
 
