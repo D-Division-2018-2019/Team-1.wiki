@@ -65,3 +65,10 @@
 |             |Compact|+               |Due to linkage mechanism it is compact to move.|
 |           |Cost| -           |Due to the complex materials used in this that cost is high compared to datum.|
 
+
+# GLASS BOX CLUSTERING
+
+![screenshot 44](https://user-images.githubusercontent.com/42562641/45315566-5f8fb780-b552-11e8-81aa-260e7e635dd9.png)
+
+
+
