@@ -88,8 +88,8 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 
 
-* Ant could be able to move with the help of electricity.
-* Due to the connection through wire it is able to move in give area only.
+* Ant could be able to move with the help legs and wheel.
+* with the help of battery energy will be flow.
 * Movement in plane surface.
 
 **3.DESIGN IDEA-3**
@@ -108,7 +108,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 * Automated movement.
 * Can lift the weight.
 * Movement in any kind of surface.
-* Includes both legs and wheels.
+* Movement with the help of legs.
 
 
 
