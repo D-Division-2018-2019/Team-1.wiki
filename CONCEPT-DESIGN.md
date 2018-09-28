@@ -89,7 +89,6 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 * Movement in plane surface.
 
 **3.DESIGN IDEA-3**
-![20180928_221124](https://user-images.githubusercontent.com/42562641/46225580-59ce0a80-c377-11e8-933a-3048da0ac25f.jpg)
 
 
 * It includes roller belt for motion.
