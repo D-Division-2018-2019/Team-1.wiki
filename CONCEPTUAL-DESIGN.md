@@ -1,45 +1,4 @@
 # Phase 2: CONCEPTUAL DESIGN
-
-**1.DESIGN IDEA-1**
-
-![screenshot 49](https://user-images.githubusercontent.com/42562641/45581567-2c388a00-b8be-11e8-98c2-040793061908.png)
-
-
-
-* It includes battery for movement.
-* Motion by wheels.
-* It has big jaws.
-* Movable in plane surface.
-
-
-**2.DESIGN IDEA-2**
-reensh![scot 50](https://user-images.githubusercontent.com/42562641/45581594-86394f80-b8be-11e8-982a-811bf708d3ac.png)
-
-
-
-
-* Ant could be able to move with the help of electricity.
-* Due to the connection through wire it is able to move in give area only.
-* Movement in plane surface.
-
-**3.DESIGN IDEA-3**
-![screenshot 37](https://user-images.githubusercontent.com/42562641/45310198-47646c00-b543-11e8-94e7-f3176cd0ed75.png)
-
-* It includes roller belt for motion.
-* Segmented jaws.
-* Energy supply through battery.
-
-**4.DESIGN IDEA-4**
-
-![screenshot 40](https://user-images.githubusercontent.com/42562641/45310347-9ad6ba00-b543-11e8-83b0-a15bb45b5f8b.png)
-
-
-* Battery inserted ant.
-* Automated movement.
-* Can lift the weight.
-* Movement in any kind of surface.
-* Includes both legs and wheels.
-
 # Below are the identified and prioritised objectives:
 1. Automatic
 1. Long time
