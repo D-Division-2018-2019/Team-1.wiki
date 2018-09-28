@@ -35,18 +35,18 @@
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|1           |Automatic  |+             |As it includes wheels, it can easily move automatically.|
+|1           |Automatic  |+             |As it includes DC motors and battery, it can easily move automatically.|
 |             |Long time|-              |Due to the presence of battery rather than current.|
-|            |Aesthetically pleasing|-         |This design includes wheels for moving where as actual ant move by legs.|
-|             |Compact|+               |As it includes wheeis and battery it will be compact for user.|                                
+|            |Aesthetically pleasing|-         |This design includes legs for moving where as actual ant move by legs.|
+|             |Compact|+               |As it includes legs and battery it will be compact for user.|                                
 |           |Cost| +           |Due to the lack of highly complex mechanism the cost is less.|                                        
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
 |2          |Automatic  |+             |As compared to roller belt it is easy to move in any surface.|
-|             |Long time|++              |Due to the presence of electricity the durability is very high.|
-|            |Aesthetically pleasing|+         |As compared to our datum this idea is more pleasing as it includes legs. |
-|             |Compact|-               |Due to wire it is not able to move in larger area.|                                
+|             |Long time|++              |Due to the presence of battery the durability is very high.|
+|            |Aesthetically pleasing|+         |As compared to  datum this  is more pleasing it includes legs and wheel .| 
+|             |Compact|-               |Due to the using of removable battery.|                                
 |           |Cost|+            |Required materials are very less as compared to datum. |                                       
 
 |Design idea no.|Objective|Score given|             Justification|
@@ -59,7 +59,7 @@
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|4           |Automatic  | ++            |As there is presence of both wheels and legs it can move easily.|
+|4           |Automatic  | ++            |As there is presence of both and legs it can move easily.|
 |             |Long time|+              |As compared to datum it requires less power. |
 |            |Aesthetically pleasing|++         |It will looks like actual ant as compared to datum.|
 |             |Compact|+               |Due to linkage mechanism it is compact to move.|
