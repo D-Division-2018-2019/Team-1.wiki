@@ -51,11 +51,11 @@
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
-|3          |Automatic  |-             | -                                        |
-|             |Long time|    -          |  -                                      |
-|            |Aesthetically pleasing|-         |  -                                   |
-|             |Compact|           -    |  -               |                                
-|           |Cost| -           | -           |                                        
+|3          |Automatic  |0            | Datum                                       |
+|             |Long time|   0          |  Datum                                    |
+|            |Aesthetically pleasing|0        |  Datum                                 |
+|             |Compact|         0    | Datum             |                                
+|           |Cost| 0           | Datum          |                                        
 
 |Design idea no.|Objective|Score given|             Justification|
 |----------------|----------|-----------|---------------------------------|
