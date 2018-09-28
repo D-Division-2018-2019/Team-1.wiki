@@ -76,7 +76,7 @@ Design a movable Robotic ant that keep working for long time.It should be move a
 
 ![design 1](https://user-images.githubusercontent.com/42562641/46226056-b2ea6e00-c378-11e8-9d23-2f1aba94aec9.jpg)
 * It includes battery for movement.
-* Motion by wheels.
+* Motion by legs.
 * It has big jaws.
 * Movable in plane surface.
 
