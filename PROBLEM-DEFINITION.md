@@ -66,7 +66,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 _As per opinion of Client and the survey that we made  problem definition is formulated as follows:_
 
 # Problem Definition version 1.1
-**Design a movable Robotic ant  that keep working for long time.It should be move automatically (wireless) and typically look like an Ant.The instruments that are going to be fixed are compactly arranged. So that it could be obtained in small sized which is compertable to use. **
+**Design a movable Robotic ant  that keep working for long time.It should be move by bluetooth control and typically look like an Ant.The instruments that are going to be fixed are compactly arranged. So that it could be obtained in small sized which is compertable to use. **
 
 
 # 1.3 Identify constraints
@@ -85,7 +85,7 @@ _As per opinion of Client and the survey that we made  problem definition is for
 * It should able to move left, right, front and back. 
 
 # Problem Definition version 1.3
-**Design a movable Robotic ant that keep working for long time.It should be move automatically (wireless)and typically look like an Ant.The robot size should be of 10cm. In length and 5cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm. It should be able to move in different directions. It must move automatically with the battery.The ant must contain tilting antenna.** 
+**Design a movable Robotic ant that keep working for long time.It should be move by bluetooth control and typically look like an Ant.The robot size should be of 20cm. In length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 1kg. It should be able to move in different directions. It must move by bluetooth  with the battery.The ant must contain jaws.** 
 
 
 
