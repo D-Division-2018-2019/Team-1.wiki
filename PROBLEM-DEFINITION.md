@@ -70,12 +70,12 @@ _As per opinion of Client and the survey that we made  problem definition is for
 
 
 # 1.3 Identify constraints
-* Robot should of size within 10cm.length and 5cm.breadth.
+* Robot should of size within 20cm.length and 10cm.breadth.
 * The cost must be within Rs.4,000/-
-* Its weight must be under 500gm.
+* Its weight must be under 1kg.
 
 # Problem Definition version 1.2
-**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 10cm.in length and 5cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 500gm.**
+**Design a movable Robotic ant that keep working for long time.It should be move automatically(wireless)and typically look like an Ant.The robot size should be of 20cm.in length and 10cm. in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 1kg.**
 
 
 # 1.4 Establish functions
