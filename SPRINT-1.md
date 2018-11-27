@@ -12,3 +12,10 @@
 
 # BILL OF MATERIALS FOR SPRINT 1
 
+|SL.NO.|SPRINT NO.|DATE  |NAME OF CONSUMABLE  |SPECIFICATION AND QUANTITY |
+|------|----------|------|--------------------|---------------------------|
+|01    |01        |      |                    |                           |
+|02    |01        |      |                    |                           |
+|03    |01        |      |                    |                           |
+|04    |01        |      |                    |                           |
+|05    |01        |      |                    |                           |
