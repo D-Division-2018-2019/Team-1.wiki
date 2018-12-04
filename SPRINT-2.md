@@ -11,6 +11,7 @@
 
 **FLOW CHART OF SPRINT 2**
 
+![sprint 2 fc](https://user-images.githubusercontent.com/42496929/49446976-5e8dbf80-f7fb-11e8-962e-66f1acfc6709.png)
 
 
 
