@@ -10,6 +10,7 @@
 
 **FLOW CHART OF SPRINT 1**
 
+![sprint 1fc](https://user-images.githubusercontent.com/42496929/49446767-ecb57600-f7fa-11e8-94fb-dd553bafbf76.png)
 
 
 
