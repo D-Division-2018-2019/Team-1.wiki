@@ -82,10 +82,9 @@ _As per opinion of Client and the survey that we made  problem definition is for
 * IT should be movable automatically.
 * It will lift the object.
 * It should have tilting antenna.
-* It should able to move left, right, front and back. 
-
+* It should able to move left, right, forward, backward.
 # Problem Definition version 1.3
-**Design a movable Robotic ant that keep working for long time.It should be move by bluetooth control and typically look like an Ant.The robot size should be of 20cm. In length and 10cm.in breadth.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 1kg. It should be able to move in different directions. It must move by bluetooth  with the battery.The ant must contain jaws.** 
+**Design a movable Robotic ant that keep working for long time.It should be move by remove control and typically look like an Ant.The robot size should be of 20 cm*10 cm.The cost of making should not cross Rs.4,000/-.The weight of the robot is around 1.5 kg. It should be able to move in different directions. It must move by remote with the battery.The ant must contain mandible which can be movable.** 
 
 
 
