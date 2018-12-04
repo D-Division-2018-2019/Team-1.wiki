@@ -18,11 +18,14 @@
 
 |SL.NO.|SPRINT NO.|DATE  |NAME OF CONSUMABLE  |SPECIFICATION AND QUANTITY |
 |------|----------|------|--------------------|---------------------------|
-|01    |01        |      |                    |                           |
-|02    |01        |      |                    |                           |
-|03    |01        |      |                    |                           |
-|04    |01        |      |                    |                           |
-|05    |01        |      |                    |                           |
+|01    |01        |26-10-18|DC MOTORS         |  30 RPM, 4 MOTORS          |
+|02    |01        |27-10-18|MOTOR DRIVERS     | L-298, 2 DRIVERS          |
+|03    |01        |27-10-18|AURDINO AND CABLE | UNO, 1                    |
+|04    |01        |30-10-18|BREADBORD         |1                          |
+|05    |01        |30-10-18|WIRES             |MALE TO MALE/MALE TO FEMALE, 25|
+|06    |01        |30-10-18|BLUETOOTH MODULE  |1                          |
+|07    |01        |30-10-18|NUT AND BOLT      |4 mm, 17                   |
+|08    |01        |27-10-18|ACRYLIC SHEET     |4 mm.                      |
 
 
 
