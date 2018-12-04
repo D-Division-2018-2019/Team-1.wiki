@@ -29,7 +29,7 @@
 
 **3-D MODEL OF SPRINT**
 
-
+![sprint 2 3d](https://user-images.githubusercontent.com/42496929/49447043-8a10aa00-f7fb-11e8-8cc1-5196fe3307cb.png)
 
 
 
