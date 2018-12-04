@@ -1,17 +1,21 @@
-# CIRCUIT DIAGRAM OF SPRINT 2
+# A. SPRINT PLANNING;
+
+
+
+**CIRCUIT DIAGRAM OF SPRINT 2**
 
 
 ![screenshot 5](https://user-images.githubusercontent.com/42496929/49068779-9cb03f80-f24d-11e8-8959-cade65b067b3.png)
 
 
 
-# FLOW CHART OF SPRINT 2
+**FLOW CHART OF SPRINT 2**
 
 
 
 
 
-# BILL OF MATERIALS FOR SPRINT 2
+**BILL OF MATERIALS FOR SPRINT 2**
 
 |SL.NO.|SPRINT NO.|DATE  |NAME OF CONSUMABLE  |SPECIFICATION AND QUANTITY |
 |------|----------|------|--------------------|---------------------------|
@@ -20,3 +24,20 @@
 |03    |02        |      |                    |                           |
 |04    |02        |      |                    |                           |
 |05    |02        |      |                    |                           |
+
+
+**3-D MODEL OF SPRINT**
+
+
+
+
+
+# B. SPRINT BUILDING;
+
+In this sprint the building phase includes the building of MANDIBLE which is movable by a SERVO MOTOR. This sprint also includes the procedure of making the ROBOTIC ANT as ASTHETICALLY PLEASING.
+
+
+# C. SPRINT TESTING;
+
+Testing of sprint 2 includes the testing of SERVO MOTOR that is rotating from 0 to 45 degree and again from 45 to 0 degree.
+And also the ANT should made as ASTHETICALLY PLEASING.  
