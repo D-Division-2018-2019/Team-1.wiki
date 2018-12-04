@@ -18,13 +18,15 @@
 
 **BILL OF MATERIALS FOR SPRINT 2**
 
-|SL.NO.|SPRINT NO.|DATE  |NAME OF CONSUMABLE  |SPECIFICATION AND QUANTITY |
-|------|----------|------|--------------------|---------------------------|
-|01    |02        |      |                    |                           |
-|02    |02        |      |                    |                           |
-|03    |02        |      |                    |                           |
-|04    |02        |      |                    |                           |
-|05    |02        |      |                    |                           |
+|SL.NO.|SPRINT NO.|DATE    |NAME OF CONSUMABLE  |SPECIFICATION AND QUANTITY |
+|------|----------|--------|--------------------|---------------------------|
+|01    |02        |15-11-18|SERVO MOTOR       |SG90, 1                    |
+|02    |02        |16-11-18|WIRES             |MALE TO MALE, 3            |
+|03    |02        |20-11-18|EXTENTION PIN     |1                          |
+|04    |02        |20-11-18|NUT AND BOLT      |2 mm. ,5                   |
+|05    |02        |25-11-18|BATTERY           |12 VOLT , 1                |
+|06    |02        |26-11-18|BALLS(BODY)       |1(BIG), 1(SMALL)           |
+|07    |02        |26-11-18|PAINT             |BLACK and RED SPRAY, 1     |
 
 
 **3-D MODEL OF SPRINT**
