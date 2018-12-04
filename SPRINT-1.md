@@ -28,6 +28,7 @@
 
 **3-D MODEL OF SPRINT**
 
+![sprint 13d](https://user-images.githubusercontent.com/42496929/49446874-1ff80500-f7fb-11e8-8660-51f358b65330.png)
 
 
 
