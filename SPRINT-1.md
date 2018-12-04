@@ -8,14 +8,12 @@
 
 
 
-** FLOW CHART OF SPRINT 1**
+**FLOW CHART OF SPRINT 1**
 
 
 
 
-
-
-** BILL OF MATERIALS FOR SPRINT 1**
+**BILL OF MATERIALS FOR SPRINT 1**
 
 |SL.NO.|SPRINT NO.|DATE  |NAME OF CONSUMABLE  |SPECIFICATION AND QUANTITY |
 |------|----------|------|--------------------|---------------------------|
